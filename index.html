@@ -4,28 +4,45 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="tbyc9Kx-H3kkbSXDUGUbol-dPNqPYqL-aRmYnbaw174" />
-  <meta name="theme-color" content="#0b0d12">
-  <meta name="description" content="ONYXIA EA؛ دستیار معاملاتی MetaTrader 5 با ابزارهای مدیریت معامله، کنترل ریسک و پنل معاملاتی روی چارت.">
+  <meta name="theme-color" content="#070a10">
+  <title>ONYXIA EA | پنل معاملاتی کامل برای MetaTrader 5</title>
+  <meta name="description" content="ONYXIA EA؛ پنل معاملاتی کامل برای MetaTrader 5: معامله با یک کلیک، حجم از روی ریسک، مدیریت پوزیشن، قفل‌های ایمنی، اتصال به تلگرام، TradingView و NinjaTrader، ژورنال و گزارش Excel. تست رایگان ۱۴ روزه. / A complete trading panel for MetaTrader 5.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="ONYXIA EA | Trading Assistant for MetaTrader 5">
-  <meta property="og:description" content="ابزارهای مدیریت معامله و کنترل ریسک، مستقیماً روی چارت MetaTrader 5.">
+  <meta property="og:title" content="ONYXIA EA | One panel. Total control.">
+  <meta property="og:description" content="پنل معاملاتی کامل برای MetaTrader 5: اجرا، مدیریت ریسک، قفل‌های ایمنی و ژورنال، روی همان چارت. / Execution, risk control, safety locks and journal on one MetaTrader 5 chart.">
   <meta property="og:image" content="https://raw.githubusercontent.com/Onyxia-ea/onyxia-website/main/assets/onyxia-banner.png">
-  <title>ONYXIA EA | دستیار معاملاتی MetaTrader 5</title>
-  <link rel="preload" as="image" href="assets/onyxia-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070a10'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23d9b76a' stroke-width='6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Vazirmatn:wght@400;500;700;800&display=swap">
+  <link rel="preload" as="image" href="assets/gallery/manual-trade-risk-reward.png">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
   <script src="script.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ONYXIA EA",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Windows (MetaTrader 5)",
+    "description": "A trading panel and Expert Advisor for MetaTrader 5: one-click orders, risk-based lot size, position management, safety locks, integrations and a trade journal.",
+    "url": "https://onyxia-website.onyxiaea.workers.dev/",
+    "downloadUrl": "https://github.com/Onyxia-ea/onyxia-licenses/releases/latest"
+  }
+  </script>
 </head>
 <body data-lang="fa">
   <a class="skip-link" href="#main">
-    <span class="fa">رفتن به محتوای اصلی</span>
-    <span class="en">Skip to content</span>
+    <span class="fa">رفتن به محتوای اصلی</span><span class="en">Skip to content</span>
   </a>
 
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="wordmark" href="#top" aria-label="ONYXIA home">
-        <span class="wordmark-mark">O</span>
-        <span>ONYXIA<span class="wordmark-ea"> EA</span></span>
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        <span class="wordmark-text">ONYXIA<span class="wordmark-ea">EA</span></span>
       </a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
@@ -33,242 +50,418 @@
       </button>
 
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
-        <a href="#features"><span class="fa">امکانات</span><span class="en">Features</span></a>
-        <a href="#gallery"><span class="fa">تصاویر محصول</span><span class="en">Gallery</span></a>
-        <a href="#getting-started"><span class="fa">شروع کار</span><span class="en">Get started</span></a>
+        <a href="#toolkit"><span class="fa">امکانات</span><span class="en">Toolkit</span></a>
+        <a href="#safety"><span class="fa">قفل‌های ایمنی</span><span class="en">Safety</span></a>
+        <a href="#connect"><span class="fa">اتصال‌ها</span><span class="en">Connect</span></a>
+        <a href="#start"><span class="fa">شروع کار</span><span class="en">Get started</span></a>
+        <a href="#manual"><span class="fa">راهنما</span><span class="en">Manual</span></a>
         <a href="#faq"><span class="fa">سؤالات متداول</span><span class="en">FAQ</span></a>
         <button class="language-toggle" type="button" aria-label="Change language">EN</button>
+        <a class="nav-cta" href="https://t.me/OnyxiaEA_Bot" target="_blank" rel="noopener"><span class="fa">دریافت لایسنس</span><span class="en">Get a license</span></a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero section" id="top">
-      <div class="container">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> <span class="fa">دستیار معاملاتی برای MetaTrader 5</span><span class="en">Trading assistant for MetaTrader 5</span></div>
           <h1>
-            <span class="fa">کنترل بیشتر بر معاملات،<br><em>مستقیماً روی چارت</em></span>
-            <span class="en">More control over your trades,<br><em>directly on the chart</em></span>
+            <span class="fa">یک پنل.<br>کنترل کامل.</span>
+            <span class="en">One panel.<br>Total control.</span>
           </h1>
           <p class="hero-lead">
-            <span class="fa">ONYXIA مجموعه‌ای از ابزارهای اجرای معامله، مدیریت پوزیشن و کنترل ریسک را در محیط MetaTrader 5 در اختیار معامله‌گر قرار می‌دهد.</span>
-            <span class="en">ONYXIA brings trade execution, position management and risk-control tools into your MetaTrader 5 chart workspace.</span>
+            <span class="fa">اونیکسیا پنل معاملاتی کامل MetaTrader 5 است: خرید و فروش با یک کلیک، حجم معامله از روی ریسک، مدیریت پوزیشن‌ها، قفل‌های ایمنی و ژورنال، همه روی همان چارت.</span>
+            <span class="en">ONYXIA is a complete trading panel for MetaTrader 5: one-click orders, lot size from your risk, position management, safety locks and a journal, all on the chart.</span>
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="https://t.me/OnyxiaEA_Bot" target="_blank" rel="noopener">
-              <span class="fa">دریافت لایسنس</span><span class="en">Get a license</span><span aria-hidden="true">↗</span>
+              <span class="fa">شروع تست رایگان ۱۴ روزه</span><span class="en">Start the 14-day free trial</span>
             </a>
             <a class="button button-secondary" href="https://github.com/Onyxia-ea/onyxia-licenses/releases/latest" target="_blank" rel="noopener">
-              <span class="fa">دانلود آخرین نسخه</span><span class="en">Download latest release</span><span aria-hidden="true">↓</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="fa">دانلود آخرین نسخه</span><span class="en">Download the latest version</span>
+              <span class="version-chip" data-latest-tag hidden></span>
             </a>
           </div>
-          <div class="hero-meta">
-            <span><i class="status-dot"></i><span class="fa">ویژه MetaTrader 5</span><span class="en">Built for MetaTrader 5</span></span>
-            <span><span class="fa">ابزارهای روی چارت</span><span class="en">On-chart tools</span></span>
-            <span><span class="fa">مدیریت ریسک</span><span class="en">Risk management</span></span>
-          </div>
+          <ul class="hero-proof">
+            <li><span class="fa">فقط MetaTrader 5 روی ویندوز</span><span class="en">MetaTrader 5 on Windows</span></li>
+            <li><span class="fa">راهنمای کامل فارسی و انگلیسی</span><span class="en">Full manual in English and Persian</span></li>
+            <li><span class="fa">پشتیبانی در تلگرام</span><span class="en">Support on Telegram</span></li>
+          </ul>
         </div>
 
-        <div class="hero-art">
-          <div class="hero-frame">
-            <img src="assets/onyxia-banner.png" alt="بنر رسمی ONYXIA EA" width="640" height="325" fetchpriority="high">
-          </div>
-          <div class="art-caption">
-            <span class="caption-line"></span>
-            <span class="fa">ابزارهای حرفه‌ای برای یک جریان کاری منظم‌تر</span>
-            <span class="en">Professional tools for a more structured workflow</span>
-          </div>
-        </div>
+        <figure class="hero-visual">
+          <div class="chart-grid" aria-hidden="true"></div>
+          <a class="window" href="assets/gallery/manual-trade-risk-reward.png" target="_blank" rel="noopener">
+            <img src="assets/gallery/manual-trade-risk-reward.png" width="731" height="459" fetchpriority="high"
+                 alt="پنل Trade اونیکسیا: دکمه‌های SELL و BUY، ماشین‌حساب حجم، حد ضرر و حد سود، و ناحیه ریسک به ریوارد روی چارت / The ONYXIA Trade panel with SELL and BUY, lot calculator, stop loss, take profit and the risk/reward zone on the chart">
+          </a>
+          <figcaption>
+            <span class="fa">تصویر واقعی از پنل، با حد ضرر، حد سود و ریسک به ریوارد روی چارت.</span>
+            <span class="en">A real screenshot: stop loss, take profit and risk/reward drawn on the chart.</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="Product summary">
-      <div class="container trust-items">
-        <span><b>MT5</b> <span class="fa">سازگار با MetaTrader 5</span><span class="en">MetaTrader 5 platform</span></span>
-        <span><b>01</b> <span class="fa">مدیریت معامله</span><span class="en">Trade management</span></span>
-        <span><b>02</b> <span class="fa">محاسبه ریسک و حجم</span><span class="en">Risk and lot sizing</span></span>
-        <span><b>03</b> <span class="fa">ابزارهای تحلیلی روی چارت</span><span class="en">On-chart analysis tools</span></span>
+    <!-- FACTS -->
+    <section class="facts" aria-label="At a glance">
+      <div class="container facts-row">
+        <p><b>22</b><span><span class="fa">الگوی کندلی با هشدار و معامله خودکار</span><span class="en">candlestick patterns, with alerts and optional auto trades</span></span></p>
+        <p><b>11</b><span><span class="fa">اندیکاتور برای تشخیص واگرایی</span><span class="en">indicators for divergence detection</span></span></p>
+        <p><b>4</b><span><span class="fa">فیلتر ایمنی: زمان، ریسک، اخبار، سشن</span><span class="en">safety filters: time, risk, news, session</span></span></p>
+        <p><b>14</b><span><span class="fa">روز تست رایگان از ربات تلگرام</span><span class="en">days of free trial from the Telegram bot</span></span></p>
       </div>
     </section>
 
-    <section class="section" id="features">
+    <!-- TOOLKIT -->
+    <section class="section" id="toolkit">
       <div class="container">
-        <div class="section-heading">
-          <div>
-            <div class="section-kicker"><span class="fa">امکانات</span><span class="en">WHAT'S INSIDE</span></div>
-            <h2><span class="fa">ابزارهای موردنیاز،<br>در یک محیط کاری</span><span class="en">A focused set of tools<br>in one workspace</span></h2>
-          </div>
-          <p><span class="fa">ONYXIA برای ساده‌تر کردن دسترسی به ابزارهای معاملاتی و مدیریت موقعیت‌ها از داخل چارت طراحی شده است.</span><span class="en">ONYXIA is designed to make trading controls and position-management utilities easier to access from the chart.</span></p>
+        <div class="section-head">
+          <h2><span class="fa">هرچه برای معامله لازم دارید،<br>در یک پنل</span><span class="en">Everything a trade needs,<br>in one panel</span></h2>
+          <p><span class="fa">هر بخش را انتخاب کنید و تصویر واقعی همان ابزار را ببینید. همه‌ی تصویرها از خود محصول گرفته شده‌اند.</span><span class="en">Pick a part to see the real tool. Every image is a screenshot of the product itself.</span></p>
         </div>
 
-        <div class="feature-grid">
-          <article class="feature-card">
-            <span class="feature-index">01</span>
-            <div class="feature-icon">⌁</div>
-            <h3><span class="fa">پنل معاملاتی روی چارت</span><span class="en">On-chart trading panel</span></h3>
-            <p><span class="fa">دسترسی سریع به کنترل‌های خرید و فروش و ابزارهای مدیریت سفارش.</span><span class="en">Quick access to buy/sell controls and order-management tools.</span></p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-index">02</span>
-            <div class="feature-icon">◈</div>
-            <h3><span class="fa">مدیریت ریسک و حجم</span><span class="en">Risk and position sizing</span></h3>
-            <p><span class="fa">محاسبه حجم معامله بر اساس پارامترهای ریسک و تنظیمات انتخابی.</span><span class="en">Calculate position size using selected risk parameters and settings.</span></p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-index">03</span>
-            <div class="feature-icon">↗</div>
-            <h3><span class="fa">ابزار ریسک به ریوارد</span><span class="en">Risk/reward tools</span></h3>
-            <p><span class="fa">بررسی بصری نقطه ورود، حد ضرر و حد سود روی نمودار.</span><span class="en">Visualize entry, stop-loss and take-profit levels on the chart.</span></p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-index">04</span>
-            <div class="feature-icon">◷</div>
-            <h3><span class="fa">سشن‌های معاملاتی</span><span class="en">Market sessions</span></h3>
-            <p><span class="fa">نمایش بازه‌های زمانی سشن‌ها در محیط نمودار.</span><span class="en">Display trading-session time windows in the chart workspace.</span></p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-index">05</span>
-            <div class="feature-icon">⌗</div>
-            <h3><span class="fa">ابزارهای تحلیل نمودار</span><span class="en">Chart-analysis tools</span></h3>
-            <p><span class="fa">ابزارهای ساختار بازار، الگوهای کندلی و واگرایی مطابق امکانات نسخه.</span><span class="en">Market-structure, candlestick and divergence tools, according to the release.</span></p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-index">06</span>
-            <div class="feature-icon">▤</div>
-            <h3><span class="fa">ژورنال و خروجی Excel</span><span class="en">Journal and Excel export</span></h3>
-            <p><span class="fa">مرور فعالیت معاملاتی و استفاده از گزارش خروجی برای بررسی عملکرد.</span><span class="en">Review trading activity and use exported reports for performance analysis.</span></p>
-          </article>
+        <div class="toolkit">
+          <div class="tab-list" role="tablist" aria-label="Toolkit">
+            <button type="button" role="tab" id="tab-trade" aria-controls="panel-trade" aria-selected="true"><span class="fa">معامله</span><span class="en">Trade</span></button>
+            <button type="button" role="tab" id="tab-manage" aria-controls="panel-manage" aria-selected="false"><span class="fa">مدیریت پوزیشن</span><span class="en">Manage</span></button>
+            <button type="button" role="tab" id="tab-sessions" aria-controls="panel-sessions" aria-selected="false"><span class="fa">سشن‌ها و اخبار</span><span class="en">Sessions and news</span></button>
+            <button type="button" role="tab" id="tab-smc" aria-controls="panel-smc" aria-selected="false">Smart Money</button>
+            <button type="button" role="tab" id="tab-candles" aria-controls="panel-candles" aria-selected="false"><span class="fa">الگوهای کندلی</span><span class="en">Candlesticks</span></button>
+            <button type="button" role="tab" id="tab-div" aria-controls="panel-div" aria-selected="false"><span class="fa">واگرایی</span><span class="en">Divergence</span></button>
+            <button type="button" role="tab" id="tab-journal" aria-controls="panel-journal" aria-selected="false"><span class="fa">ژورنال و گزارش</span><span class="en">Journal and reports</span></button>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-trade" aria-labelledby="tab-trade">
+            <div class="panel-copy">
+              <h3><span class="fa">معامله با یک کلیک، با ریسکی که خودتان تعیین کرده‌اید</span><span class="en">One-click trading, sized by the risk you choose</span></h3>
+              <ul>
+                <li><span class="fa">دکمه‌های بزرگ SELL و BUY با قیمت زنده؛ حجم ثابت یا درصدی از بالانس.</span><span class="en">Large SELL and BUY buttons with the live price; fixed lot or a percent of your balance.</span></li>
+                <li><span class="fa">حد ضرر و حد سود روی چارت، با نمایش تعداد پوینت و مبلغ هر کدام.</span><span class="en">Stop loss and take profit on the chart, each shown in points and in money.</span></li>
+                <li><span class="fa">ریسک به ریوارد ثابت (مثلاً ۱ به ۲) و ناحیه‌ی رنگی سود و زیان روی نمودار.</span><span class="en">A fixed risk/reward (for example 1 : 2) and a coloured profit and loss zone on the chart.</span></li>
+                <li><span class="fa">سفارش‌های Limit و Stop، تکی یا به‌صورت پله‌ای، و کلیدهای میانبر.</span><span class="en">Limit and Stop orders, single or as a ladder, and keyboard hotkeys.</span></li>
+              </ul>
+            </div>
+            <a class="panel-shot" href="assets/gallery/manual-trade-risk-reward.png" target="_blank" rel="noopener">
+              <img src="assets/gallery/manual-trade-risk-reward.png" width="731" height="459" loading="lazy" style="--w:731px" alt="پنل معامله دستی و ابزار ریسک به ریوارد / Manual trading panel and the risk/reward tool">
+            </a>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-manage" aria-labelledby="tab-manage" hidden>
+            <div class="panel-copy">
+              <h3><span class="fa">مدیریت پوزیشن‌های باز، بدون دست‌کاری معامله‌ی جدید</span><span class="en">Manage open positions without opening new ones</span></h3>
+              <ul>
+                <li><span class="fa">حد ضرر و حد سود با روش دلخواه، سر به سر (Break Even)، قفل سود و خروج سر به سر خالص با احتساب هزینه‌ها.</span><span class="en">Stop loss and take profit by the method you choose, Break Even, Lock Profit and a net-zero exit that includes costs.</span></li>
+                <li><span class="fa">Trailing Stop خودکار و Partial Close در سطح‌های سود یا زیان.</span><span class="en">Automatic Trailing Stop and Partial Close at profit or loss levels.</span></li>
+                <li><span class="fa">Close All با محدوده و فیلتر، برای پوزیشن‌ها یا سفارش‌های معلق.</span><span class="en">Close All by scope and filters, for positions or pending orders.</span></li>
+                <li><span class="fa">بستن و مدیریت هیچ‌وقت توسط قفل‌های ایمنی مسدود نمی‌شود.</span><span class="en">Closing and managing are never blocked by the safety locks.</span></li>
+              </ul>
+            </div>
+            <div class="panel-note">
+              <p class="note-title"><span class="fa">پنج صفحه‌ی تب Manage</span><span class="en">The five pages of the Manage tab</span></p>
+              <dl>
+                <div><dt>Stop Loss</dt><dd><span class="fa">تنظیم و جابه‌جایی حد ضرر</span><span class="en">Set and move the stop</span></dd></div>
+                <div><dt>Take Profit</dt><dd><span class="fa">تنظیم و جابه‌جایی حد سود</span><span class="en">Set and move the target</span></dd></div>
+                <div><dt>Trailing Stop</dt><dd><span class="fa">دنبال کردن قیمت</span><span class="en">Follow the price</span></dd></div>
+                <div><dt>Partial Close</dt><dd><span class="fa">بستن بخشی از حجم</span><span class="en">Close part of the volume</span></dd></div>
+                <div><dt>Close All</dt><dd><span class="fa">بستن همه، با فیلتر</span><span class="en">Close everything, with filters</span></dd></div>
+              </dl>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-sessions" aria-labelledby="tab-sessions" hidden>
+            <div class="panel-copy">
+              <h3><span class="fa">بدانید بازار کی باز است و کی نباید معامله کنید</span><span class="en">Know when the market is open and when to stay out</span></h3>
+              <ul>
+                <li><span class="fa">سشن‌های سیدنی، توکیو، لندن و نیویورک روی چارت، با هشدار شروع و پایان.</span><span class="en">Sydney, Tokyo, London and New York sessions on the chart, with start and end alerts.</span></li>
+                <li><span class="fa">فیلتر سشن: خارج از سشن‌های انتخابی معامله‌ی جدید باز نمی‌شود.</span><span class="en">A session filter: no new trades outside the sessions you pick.</span></li>
+                <li><span class="fa">تقویم اقتصادی و فیلتر اخبار با هشدار و خط خبر روی چارت.</span><span class="en">An economic calendar and news filter with alerts and news lines on the chart.</span></li>
+                <li><span class="fa">برنامه‌ی هفتگی: روزها و ساعت‌های مجاز، و توقف جمعه.</span><span class="en">A weekly schedule: allowed days and hours, and a Friday stop.</span></li>
+              </ul>
+            </div>
+            <a class="panel-shot" href="assets/gallery/market-sessions.png" target="_blank" rel="noopener">
+              <img src="assets/gallery/market-sessions.png" width="1342" height="741" loading="lazy" alt="تنظیمات و نمایش سشن‌های بازار روی چارت / Market-session settings and the session overlay on the chart">
+            </a>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-smc" aria-labelledby="tab-smc" hidden>
+            <div class="panel-copy">
+              <h3><span class="fa">ساختار بازار، خودکار روی چارت</span><span class="en">Market structure, drawn for you</span></h3>
+              <ul>
+                <li><span class="fa">سقف و کف‌های مهم، شکست ساختار (BOS) و تغییر کاراکتر (CHoCH).</span><span class="en">Swing highs and lows, Break of Structure (BOS) and Change of Character (CHoCH).</span></li>
+                <li><span class="fa">ساختار داخلی برای واکنش سریع‌تر، همراه با ناحیه‌های سفارش و شکاف‌های ارزش.</span><span class="en">Internal structure for faster reaction, with order blocks and fair value gaps.</span></li>
+                <li><span class="fa">هشدار و، اگر اجازه بدهید، باز کردن معامله.</span><span class="en">Alerts and, if you allow it, trade entries.</span></li>
+              </ul>
+            </div>
+            <a class="panel-shot" href="assets/gallery/smart-money-structure.png" target="_blank" rel="noopener">
+              <img src="assets/gallery/smart-money-structure.png" width="1230" height="795" loading="lazy" alt="رابط و چارت Smart Money اونیکسیا / The ONYXIA Smart Money interface and chart">
+            </a>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-candles" aria-labelledby="tab-candles" hidden>
+            <div class="panel-copy">
+              <h3><span class="fa">۲۲ الگوی کندلی، با کنترل کامل شما</span><span class="en">22 candlestick patterns, under your control</span></h3>
+              <ul>
+                <li><span class="fa">با بسته شدن هر کندل، الگو تشخیص داده و روی چارت علامت زده می‌شود.</span><span class="en">When a candle closes, the pattern is detected and marked on the chart.</span></li>
+                <li><span class="fa">برای هر الگو جداگانه تعیین می‌کنید: فقط علامت، هشدار، یا باز کردن معامله.</span><span class="en">Choose per pattern: only mark it, send an alert, or open a trade.</span></li>
+                <li><span class="fa">کلید Heiken Ashi برای مشاهده‌ی روند هموارتر.</span><span class="en">A Heiken Ashi switch for a smoother view of the trend.</span></li>
+              </ul>
+            </div>
+            <a class="panel-shot" href="assets/gallery/candlestick-patterns.png" target="_blank" rel="noopener">
+              <img src="assets/gallery/candlestick-patterns.png" width="1582" height="749" loading="lazy" alt="تنظیمات الگوهای کندلی و علامت‌ها روی چارت / Candle type settings and the pattern marks on the chart">
+            </a>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-div" aria-labelledby="tab-div" hidden>
+            <div class="panel-copy">
+              <h3><span class="fa">واگرایی معمولی و پنهان، روی ۱۱ اندیکاتور</span><span class="en">Regular and hidden divergence on 11 indicators</span></h3>
+              <ul>
+                <li><span class="fa">MACD، هیستوگرام MACD، RSI، Stochastic، CCI، Momentum، OBV، VWMACD، CMF، MFI و یک اندیکاتور خارجی.</span><span class="en">MACD, MACD histogram, RSI, Stochastic, CCI, Momentum, OBV, VWMACD, CMF, MFI and one external indicator.</span></li>
+                <li><span class="fa">رسم روی چارت، هشدار، و در صورت اجازه‌ی شما باز کردن معامله.</span><span class="en">Drawn on the chart, with alerts and, if you allow it, trade entries.</span></li>
+                <li><span class="fa">چند اندیکاتور با واگرایی روی یک کندل، نشانه‌ی قوی‌تری است. واگرایی هشدار است، نه دستور ورود.</span><span class="en">Several indicators diverging on one bar is a stronger sign. Divergence is a warning, not an entry order.</span></li>
+              </ul>
+            </div>
+            <a class="panel-shot" href="assets/gallery/divergence-analysis.png" target="_blank" rel="noopener">
+              <img src="assets/gallery/divergence-analysis.png" width="520" height="248" loading="lazy" style="--w:520px" alt="کنترل‌های واگرایی و نمایش روی چارت / Divergence controls and the chart overlay">
+            </a>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-journal" aria-labelledby="tab-journal" hidden>
+            <div class="panel-copy">
+              <h3><span class="fa">ژورنال خودکار و گزارش Excel</span><span class="en">An automatic journal and an Excel report</span></h3>
+              <ul>
+                <li><span class="fa">هر معامله خودکار ثبت می‌شود؛ تاریخچه‌ی حساب هم با یک دکمه همگام می‌شود.</span><span class="en">Every trade is recorded automatically; the account history syncs with one button.</span></li>
+                <li><span class="fa">گزارش Excel، عکس چارت در ورود و خروج، و بدترین و بهترین قیمتی که معامله دیده است.</span><span class="en">An Excel report, chart pictures at entry and exit, and the worst and best price each trade reached.</span></li>
+                <li><span class="fa">Insights: افت سرمایه، نقشه‌ی حرارتی ماهانه، توزیع سود و زیان و تحلیلگر ریسک.</span><span class="en">Insights: drawdown, a monthly heat map, the profit and loss distribution and a risk analyzer.</span></li>
+                <li><span class="fa">کارت Account Detail با آمار روزانه، هفتگی و ماهانه.</span><span class="en">An Account Detail card with daily, weekly and monthly statistics.</span></li>
+              </ul>
+            </div>
+            <a class="panel-shot" href="assets/gallery/trading-journal-dashboard.png" target="_blank" rel="noopener">
+              <img src="assets/gallery/trading-journal-dashboard.png" width="1350" height="883" loading="lazy" alt="پنل ژورنال و گزارش Excel / The Journal panel and the exported Excel report">
+            </a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section gallery-section" id="gallery">
+    <!-- SAFETY -->
+    <section class="section band" id="safety">
+      <div class="container safety-grid">
+        <div class="safety-copy">
+          <h2><span class="fa">قانون‌های خودتان،<br>در هر معامله اجرا می‌شوند</span><span class="en">Your rules,<br>enforced on every trade</span></h2>
+          <p><span class="fa">هر قفل بسته، معامله‌ی جدید را از همه‌ی بخش‌های پنل مسدود می‌کند: دکمه‌های دستی، سفارش‌های معلق، استراتژی‌ها، TradingView و NinjaTrader. وضعیت را همیشه روی چراغ لوگو و خط رنگی زیر نوار عنوان می‌بینید.</span><span class="en">A closed lock blocks new trades from every part of the panel: manual buttons, pending orders, strategies, TradingView and NinjaTrader. You always see the state on the logo light and the coloured line under the title bar.</span></p>
+          <p class="safety-promise"><span class="fa">بستن و مدیریت پوزیشن‌های باز هرگز مسدود نمی‌شود.</span><span class="en">Closing and managing open positions is never blocked.</span></p>
+        </div>
+
+        <div class="gates" aria-label="Safety locks">
+          <div class="gate-status"><i class="led led-ok"></i><strong><span class="fa">معامله مجاز است</span><span class="en">Trading allowed</span></strong><span class="gate-state"><span class="fa">همه‌ی قفل‌ها باز</span><span class="en">All locks open</span></span></div>
+          <div class="gate">
+            <h3>Time Trade</h3>
+            <p><span class="fa">روزها و ساعت‌های مجاز، توقف جمعه.</span><span class="en">Allowed days and hours, Friday stop.</span></p>
+          </div>
+          <div class="gate">
+            <h3>Risk Manage</h3>
+            <p><span class="fa">قفل زیان، سود و افت سرمایه‌ی روزانه، سهمیه‌ی روزانه‌ی معامله.</span><span class="en">Daily loss, profit and drawdown locks, daily trade quotas.</span></p>
+          </div>
+          <div class="gate">
+            <h3>News time</h3>
+            <p><span class="fa">تقویم اقتصادی و فیلتر اخبار.</span><span class="en">Economic calendar and news filter.</span></p>
+          </div>
+          <div class="gate">
+            <h3>Session time</h3>
+            <p><span class="fa">سیدنی، توکیو، لندن و نیویورک.</span><span class="en">Sydney, Tokyo, London and New York.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONNECT -->
+    <section class="section" id="connect">
       <div class="container">
-        <div class="section-heading">
-          <div>
-            <div class="section-kicker"><span class="fa">نمای واقعی محصول</span><span class="en">PRODUCT PREVIEW</span></div>
-            <h2><span class="fa">ONYXIA را در محیط واقعی ببینید</span><span class="en">See ONYXIA in action</span></h2>
-          </div>
-          <p><span class="fa">تصاویر زیر از محیط واقعی محصول تهیه شده‌اند؛ برای مشاهده هر تصویر در اندازه بزرگ‌تر روی آن کلیک کنید.</span><span class="en">These are product screenshots. Select any image to view it at full size.</span></p>
+        <div class="section-head">
+          <h2><span class="fa">به ابزارهای دیگرتان وصل شوید</span><span class="en">Connect the tools you already use</span></h2>
+          <p><span class="fa">این بخش‌ها از قفل‌های ایمنی همان دکمه‌های دستی پیروی می‌کنند. پیش از استفاده روی حساب واقعی، روی دمو امتحان کنید.</span><span class="en">These parts follow the same safety locks as the manual buttons. Test them on a demo account before going live.</span></p>
         </div>
 
-        <div class="gallery-grid">
-          <a class="gallery-card gallery-wide" href="assets/gallery/smart-money-structure.png" target="_blank" rel="noopener">
-            <img src="assets/gallery/smart-money-structure.png" alt="نمای واقعی ابزار Smart Money Structure در ONYXIA" loading="lazy">
-            <span class="gallery-label"><b>01</b><span><strong>Smart Money Structure</strong><small><span class="fa">ساختار بازار و سطوح نمودار</span><span class="en">Market structure and chart levels</span></small></span><i>↗</i></span>
-          </a>
-          <a class="gallery-card" href="assets/gallery/candlestick-patterns.png" target="_blank" rel="noopener">
-            <img src="assets/gallery/candlestick-patterns.png" alt="تنظیمات و نمایش الگوهای کندلی ONYXIA" loading="lazy">
-            <span class="gallery-label"><b>02</b><span><strong>Candlestick Tools</strong><small><span class="fa">ابزارهای کندلی</span><span class="en">Candlestick tools</span></small></span><i>↗</i></span>
-          </a>
-          <a class="gallery-card" href="assets/gallery/divergence-analysis.png" target="_blank" rel="noopener">
-            <img src="assets/gallery/divergence-analysis.png" alt="ابزار تحلیل واگرایی ONYXIA" loading="lazy">
-            <span class="gallery-label"><b>03</b><span><strong>Divergence Analysis</strong><small><span class="fa">تحلیل واگرایی</span><span class="en">Divergence analysis</span></small></span><i>↗</i></span>
-          </a>
-          <a class="gallery-card" href="assets/gallery/manual-trade-risk-reward.png" target="_blank" rel="noopener">
-            <img src="assets/gallery/manual-trade-risk-reward.png" alt="پنل معامله دستی و ابزار ریسک به ریوارد ONYXIA" loading="lazy">
-            <span class="gallery-label"><b>04</b><span><strong>Manual Trading &amp; Risk/Reward</strong><small><span class="fa">معامله دستی و ریسک به ریوارد</span><span class="en">Manual trading and risk/reward</span></small></span><i>↗</i></span>
-          </a>
-          <a class="gallery-card" href="assets/gallery/market-sessions.png" target="_blank" rel="noopener">
-            <img src="assets/gallery/market-sessions.png" alt="نمای سشن‌های معاملاتی در ONYXIA" loading="lazy">
-            <span class="gallery-label"><b>05</b><span><strong>Market Sessions</strong><small><span class="fa">سشن‌های بازار</span><span class="en">Market sessions</span></small></span><i>↗</i></span>
-          </a>
-          <a class="gallery-card gallery-wide" href="assets/gallery/trading-journal-dashboard.png" target="_blank" rel="noopener">
-            <img src="assets/gallery/trading-journal-dashboard.png" alt="داشبورد ژورنال معاملاتی و گزارش Excel اکسپرت ONYXIA" loading="lazy">
-            <span class="gallery-label"><b>06</b><span><strong>Trading Journal &amp; Excel Report</strong><small><span class="fa">ژورنال معاملاتی و گزارش اکسل</span><span class="en">Trading journal and Excel report</span></small></span><i>↗</i></span>
-          </a>
+        <div class="connect-list">
+          <article>
+            <h3>Telegram</h3>
+            <p><span class="fa">هر رویداد معامله‌ی حساب شما (باز شدن، تغییر، بسته شدن، سفارش معلق، بستن بخشی) به کانال، گروه یا چت تلگرام شما ارسال می‌شود.</span><span class="en">Every trade event of your account (open, modify, close, pending order, partial close) is posted to your Telegram channel, group or chat.</span></p>
+          </article>
+          <article>
+            <h3>TradingView</h3>
+            <p><span class="fa">هشدارهای چارت TradingView شما (خرید، فروش، سفارش معلق، بستن، تغییر، سر به سر و ...) به معامله‌ی واقعی تبدیل می‌شوند.</span><span class="en">Alerts of your TradingView charts (buy, sell, pending orders, close, modify, break-even and more) are executed as real trades.</span></p>
+          </article>
+          <article>
+            <h3>NinjaTrader 8</h3>
+            <p><span class="fa">با یک اتصال TCP، برنامه‌های NinjaScript شما دستور معامله (خرید، فروش، بستن، تغییر) به اونیکسیا می‌فرستند.</span><span class="en">Over a TCP connection, your NinjaScript programs send trade commands (buy, sell, close, modify) to ONYXIA.</span></p>
+          </article>
+          <article>
+            <h3>Copy Trade</h3>
+            <p><span class="fa">یک حساب Master معاملاتش را به یک یا چند حساب Slave می‌رساند؛ روی یک کامپیوتر یا از راه دور با سرور Relay. اگر Master قطع شود، Slave هیچ معامله‌ای را نمی‌بندد.</span><span class="en">One Master account sends its trades to one or more Slave accounts, on one PC or remotely through a relay server. If the Master goes offline, the Slaves close nothing.</span></p>
+          </article>
+          <article>
+            <h3>HFT</h3>
+            <p><span class="fa">موتور stop-and-reverse: دو سفارش Stop دور قیمت؛ هر طرف فعال شد با Trailing Stop دنبال می‌شود و در صورت استاپ، معامله برعکس می‌شود.</span><span class="en">A stop-and-reverse engine: two stop orders around the price; whichever fills is trailed, and when it is stopped out the trade reverses.</span></p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section start-section" id="getting-started">
-      <div class="container start-layout">
-        <div>
-          <div class="section-kicker"><span class="fa">شروع کار</span><span class="en">GETTING STARTED</span></div>
-          <h2><span class="fa">شروع استفاده از ONYXIA</span><span class="en">Get started with ONYXIA</span></h2>
-          <p class="start-intro"><span class="fa">نسخه عمومی را از صفحه رسمی انتشار دریافت کنید و راهنمای نصب را پیش از اجرا مطالعه کنید.</span><span class="en">Get the public release from the official release page and review the installation guide before use.</span></p>
-          <div class="start-actions">
-            <a class="button button-primary" href="https://github.com/Onyxia-ea/onyxia-licenses/releases/latest" target="_blank" rel="noopener">
-              <span class="fa">دانلود آخرین نسخه</span><span class="en">Download latest version</span><span aria-hidden="true">↗</span>
-            </a>
-            <a class="text-link" href="https://github.com/Onyxia-ea/onyxia-licenses/blob/main/docs/INSTALLATION.md" target="_blank" rel="noopener">
-              <span class="fa">مطالعه راهنمای نصب</span><span class="en">Read installation guide</span><span aria-hidden="true">→</span>
-            </a>
-          </div>
+    <!-- START -->
+    <section class="section band" id="start">
+      <div class="container">
+        <div class="section-head">
+          <h2><span class="fa">از دانلود تا اولین معامله</span><span class="en">From download to your first trade</span></h2>
+          <p><span class="fa">یک لایسنس برای هر کامپیوتر؛ همه‌ی حساب‌های MT5 همان کامپیوتر را پوشش می‌دهد.</span><span class="en">One license per computer; it covers every MT5 account on that computer.</span></p>
         </div>
-        <div class="steps-card">
-          <div class="step">
-            <span class="step-number">01</span>
-            <div><h3><span class="fa">دریافت نسخه</span><span class="en">Download</span></h3><p><span class="fa">فایل نسخه عمومی را از صفحه Releases دریافت کنید.</span><span class="en">Get the public package from the Releases page.</span></p></div>
-          </div>
-          <div class="step">
-            <span class="step-number">02</span>
-            <div><h3><span class="fa">مطالعه راهنما و نصب</span><span class="en">Read and install</span></h3><p><span class="fa">مراحل راهنمای نصب را با دقت دنبال کنید.</span><span class="en">Follow the installation guide carefully.</span></p></div>
-          </div>
-          <div class="step">
-            <span class="step-number">03</span>
-            <div><h3><span class="fa">دریافت لایسنس</span><span class="en">Get a license</span></h3><p><span class="fa">برای روند لایسنس و پشتیبانی به کانال رسمی تلگرام مراجعه کنید.</span><span class="en">Use the official Telegram bot for the license process and support.</span></p></div>
-          </div>
+
+        <ol class="steps">
+          <li>
+            <h3><span class="fa">دانلود</span><span class="en">Download</span></h3>
+            <p><span class="fa">آخرین نسخه را از صفحه‌ی Releases بگیرید و فایل RAR را باز کنید.</span><span class="en">Get the latest version from the Releases page and extract the RAR file.</span></p>
+          </li>
+          <li>
+            <h3><span class="fa">نصب</span><span class="en">Install</span></h3>
+            <p><span class="fa">فایل <code>ONYXIA EA.ex5</code> را در <code>MQL5/Experts</code> بگذارید و در تنظیمات MetaTrader آدرس <code>raw.githubusercontent.com</code> را برای WebRequest مجاز کنید.</span><span class="en">Put <code>ONYXIA EA.ex5</code> in <code>MQL5/Experts</code> and allow <code>raw.githubusercontent.com</code> for WebRequest in MetaTrader.</span></p>
+          </li>
+          <li>
+            <h3><span class="fa">لایسنس</span><span class="en">License</span></h3>
+            <p><span class="fa">ربات را روی چارت بگذارید تا شناسه‌ی دستگاه (Device ID) را نشان دهد. آن را برای ربات تلگرام بفرستید، تست ۱۴ روزه یا لایسنس بگیرید و فایل را ذخیره کنید.</span><span class="en">Attach the EA to a chart to see your Device ID. Send it to the Telegram bot, take the 14-day trial or a license, and save the file.</span></p>
+          </li>
+          <li>
+            <h3><span class="fa">معامله</span><span class="en">Trade</span></h3>
+            <p><span class="fa">پنل باز می‌شود. ابتدا روی حساب دمو امتحان کنید، بعد روی حساب واقعی.</span><span class="en">The panel opens. Try it on a demo account first, then on a live one.</span></p>
+          </li>
+        </ol>
+
+        <div class="license-strip">
+          <p><b><span class="fa">تست رایگان ۱۴ روزه</span><span class="en">14-day free trial</span></b><span><span class="fa">از ربات تلگرام</span><span class="en">from the Telegram bot</span></span></p>
+          <p><b><span class="fa">تمدید خودکار</span><span class="en">Automatic renewal</span></b><span><span class="fa">فایل لایسنس خودش به‌روز می‌شود</span><span class="en">the license file updates itself</span></span></p>
+          <p><b><span class="fa">اعلان نسخه‌ی جدید</span><span class="en">Update notices</span></b><span><span class="fa">یک بار، با دکمه‌ی Download</span><span class="en">once, with a Download button</span></span></p>
+        </div>
+
+        <div class="start-actions">
+          <a class="button button-primary" href="https://t.me/OnyxiaEA_Bot" target="_blank" rel="noopener"><span class="fa">ورود به ربات لایسنس</span><span class="en">Open the license bot</span></a>
+          <a class="button button-secondary" href="https://github.com/Onyxia-ea/onyxia-licenses/blob/main/docs/INSTALLATION.md" target="_blank" rel="noopener"><span class="fa">راهنمای نصب</span><span class="en">Installation guide</span></a>
         </div>
       </div>
     </section>
 
-    <section class="section faq-section" id="faq">
-      <div class="container faq-layout">
-        <div>
-          <div class="section-kicker"><span class="fa">راهنمای سریع</span><span class="en">QUICK ANSWERS</span></div>
-          <h2><span class="fa">سؤالات متداول</span><span class="en">Frequently asked questions</span></h2>
+    <!-- MANUAL -->
+    <section class="section" id="manual">
+      <div class="container manual-grid">
+        <div class="manual-copy">
+          <h2><span class="fa">پیش از معامله، راهنما را بخوانید</span><span class="en">Read the manual before you trade</span></h2>
+          <p><span class="fa">راهنمای کامل کاربر، بیش از ۱۳۰ صفحه با تصویر، مثال و عیب‌یابی، به دو زبان. هر پنل، ابزار و تنظیم توضیح داده شده است.</span><span class="en">The complete user manual: more than 130 pages with screenshots, examples and troubleshooting, in two languages. Every panel, tool and setting is explained.</span></p>
+          <a class="text-link" href="https://github.com/Onyxia-ea/onyxia-licenses/tree/main/docs/manual" target="_blank" rel="noopener"><span class="fa">باز کردن پوشه‌ی راهنماها در GitHub</span><span class="en">Open the manuals folder on GitHub</span></a>
         </div>
+
+        <ul class="files">
+          <li>
+            <div><strong><span class="fa">راهنمای کاربر (فارسی)</span><span class="en">User manual (Persian)</span></strong><small>PDF, Word</small></div>
+            <span class="file-links">
+              <a href="https://github.com/Onyxia-ea/onyxia-licenses/blob/main/docs/manual/Onyxia_EA_User_Guide_FA.pdf" target="_blank" rel="noopener">PDF</a>
+              <a href="https://github.com/Onyxia-ea/onyxia-licenses/raw/refs/heads/main/docs/manual/Onyxia_EA_User_Guide_FA.docx" rel="noopener">Word</a>
+            </span>
+          </li>
+          <li>
+            <div><strong><span class="fa">راهنمای کاربر (انگلیسی)</span><span class="en">User manual (English)</span></strong><small>PDF, Word</small></div>
+            <span class="file-links">
+              <a href="https://github.com/Onyxia-ea/onyxia-licenses/blob/main/docs/manual/Onyxia_EA_User_Guide_EN.pdf" target="_blank" rel="noopener">PDF</a>
+              <a href="https://github.com/Onyxia-ea/onyxia-licenses/raw/refs/heads/main/docs/manual/Onyxia_EA_User_Guide_EN.docx" rel="noopener">Word</a>
+            </span>
+          </li>
+          <li>
+            <div><strong><span class="fa">راهنمای نصب و لایسنس</span><span class="en">Installation and license guide</span></strong><small>GitHub</small></div>
+            <span class="file-links">
+              <a href="https://github.com/Onyxia-ea/onyxia-licenses/blob/main/docs/INSTALLATION.md" target="_blank" rel="noopener"><span class="fa">باز کردن</span><span class="en">Open</span></a>
+            </span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section band" id="faq">
+      <div class="container faq-grid">
+        <h2><span class="fa">سؤالات متداول</span><span class="en">Frequently asked questions</span></h2>
         <div class="faq-list">
           <details>
-            <summary><span class="fa">ONYXIA برای کدام پلتفرم است؟</span><span class="en">Which platform does ONYXIA support?</span></summary>
-            <p><span class="fa">ONYXIA EA برای MetaTrader 5 طراحی شده است. پیش از نصب، الزامات نسخه و راهنمای رسمی را بررسی کنید.</span><span class="en">ONYXIA EA is designed for MetaTrader 5. Check the release requirements and official guide before installation.</span></p>
+            <summary><span class="fa">اونیکسیا روی چه پلتفرمی کار می‌کند؟</span><span class="en">Which platform does ONYXIA run on?</span></summary>
+            <p><span class="fa">روی MetaTrader 5 نسخه‌ی دسکتاپ ویندوز. یک کامپیوتر یا VPS ویندوزی که هنگام معامله روشن بماند لازم است.</span><span class="en">On the desktop version of MetaTrader 5 for Windows. You need a Windows PC or VPS that stays on while you trade.</span></p>
           </details>
           <details>
-            <summary><span class="fa">چطور لایسنس دریافت کنم؟</span><span class="en">How do I get a license?</span></summary>
-            <p><span class="fa">از دکمه دریافت لایسنس وارد ربات رسمی تلگرام شوید و مراحل اعلام‌شده در ربات را دنبال کنید.</span><span class="en">Open the official Telegram license bot and follow the steps provided there.</span></p>
+            <summary><span class="fa">چطور لایسنس یا تست رایگان بگیرم؟</span><span class="en">How do I get a license or the free trial?</span></summary>
+            <p><span class="fa">ربات را روی چارت بگذارید تا شناسه‌ی دستگاه (Device ID) نمایش داده شود. آن را برای ربات تلگرام اونیکسیا بفرستید. تست رایگان ۱۴ روزه و لایسنس از همان ربات داده می‌شود. فایل دریافتی را ذخیره کنید و ربات را دوباره روی چارت بگذارید.</span><span class="en">Attach the EA to a chart to see your Device ID and send it to the ONYXIA Telegram bot. The 14-day free trial and licenses both come from that bot. Save the file you receive and attach the EA again.</span></p>
           </details>
           <details>
-            <summary><span class="fa">آیا ONYXIA سود را تضمین می‌کند؟</span><span class="en">Does ONYXIA guarantee profits?</span></summary>
-            <p><span class="fa">خیر. ONYXIA ابزار معاملاتی و مدیریت معامله است و هیچ سودی را تضمین نمی‌کند. معامله‌گری ریسک مالی دارد.</span><span class="en">No. ONYXIA is a trading and trade-management tool and does not guarantee profits. Trading involves financial risk.</span></p>
+            <summary><span class="fa">یک لایسنس چند حساب را پوشش می‌دهد؟</span><span class="en">How many accounts does one license cover?</span></summary>
+            <p><span class="fa">لایسنس به شناسه‌ی دستگاه گره خورده است و همه‌ی حساب‌های MT5 همان کامپیوتر را پوشش می‌دهد.</span><span class="en">A license is tied to your Device ID and covers every MT5 account on that computer.</span></p>
           </details>
           <details>
-            <summary><span class="fa">از کجا راهنمایی و پشتیبانی بگیرم؟</span><span class="en">Where can I get help?</span></summary>
-            <p><span class="fa">از کانال پشتیبانی رسمی تلگرام استفاده کنید. اطلاعات حساس مانند Device ID و فایل لایسنس را در مخزن عمومی یا Issues منتشر نکنید.</span><span class="en">Use the official Telegram support channel. Do not post sensitive information such as your Device ID or license file in public repositories or issues.</span></p>
+            <summary><span class="fa">پنل به چه زبانی است؟</span><span class="en">What language is the panel in?</span></summary>
+            <p><span class="fa">پنل انگلیسی است. راهنمای کامل کاربر به فارسی و انگلیسی منتشر شده و همه‌ی عنوان‌های پنل را همان‌طور که روی پنل نوشته شده‌اند توضیح می‌دهد.</span><span class="en">The panel is in English. The full user manual is published in Persian and English and explains every caption exactly as it appears on the panel.</span></p>
+          </details>
+          <details>
+            <summary><span class="fa">آیا ربات خودش معامله می‌کند؟</span><span class="en">Does it trade by itself?</span></summary>
+            <p><span class="fa">به‌صورت پیش‌فرض شما معامله می‌کنید. بخش‌های خودکار (HFT، الگوهای کندلی، واگرایی، Smart Money، TradingView، NinjaTrader و Copy Trade) فقط وقتی که خودتان روشنشان کنید معامله باز می‌کنند و از قفل‌های ایمنی پیروی می‌کنند. اول روی دمو امتحان کنید.</span><span class="en">By default you place the trades. The automatic parts (HFT, candlestick patterns, divergence, Smart Money, TradingView, NinjaTrader and Copy Trade) open trades only after you start them, and they follow the safety locks. Try them on a demo account first.</span></p>
+          </details>
+          <details>
+            <summary><span class="fa">چرا باید WebRequest و DLL را مجاز کنم؟</span><span class="en">Why allow WebRequest and DLL imports?</span></summary>
+            <p><span class="fa">آدرس <code>https://raw.githubusercontent.com</code> برای تمدید خودکار لایسنس و اعلان نسخه‌ی جدید لازم است. «Allow DLL imports» اختیاری است و فقط دکمه‌های کمکی مثل Copy ID و باز کردن مرورگر را فعال می‌کند. معامله به آن وابسته نیست.</span><span class="en">The address <code>https://raw.githubusercontent.com</code> is needed for automatic license renewal and update notices. «Allow DLL imports» is optional and only turns on helper buttons such as Copy ID and opening the browser. Trading does not depend on it.</span></p>
+          </details>
+          <details>
+            <summary><span class="fa">آیا اونیکسیا سود را تضمین می‌کند؟</span><span class="en">Does ONYXIA guarantee profits?</span></summary>
+            <p><span class="fa">خیر. اونیکسیا ابزار معامله و مدیریت معامله است و هیچ سودی را تضمین نمی‌کند. معامله‌گری ریسک مالی دارد.</span><span class="en">No. ONYXIA is a trading and trade-management tool and guarantees no profit. Trading involves financial risk.</span></p>
+          </details>
+          <details>
+            <summary><span class="fa">از کجا پشتیبانی بگیرم؟</span><span class="en">Where do I get support?</span></summary>
+            <p><span class="fa">از پشتیبانی رسمی تلگرام. شناسه‌ی دستگاه، فایل لایسنس و اطلاعات حساب را در GitHub یا جای عمومی منتشر نکنید.</span><span class="en">Use the official Telegram support. Never post your Device ID, license file or account details on GitHub or any public place.</span></p>
           </details>
         </div>
       </div>
     </section>
 
-    <section class="closing-cta">
+    <!-- CLOSING -->
+    <section class="closing">
       <div class="container closing-inner">
         <div>
-          <div class="section-kicker"><span class="fa">قدم بعدی</span><span class="en">NEXT STEP</span></div>
-          <h2><span class="fa">امکانات ONYXIA را بررسی کنید</span><span class="en">Explore what ONYXIA can do</span></h2>
-          <p><span class="fa">نسخه عمومی، راهنمای نصب و مسیر دریافت لایسنس از کانال‌های رسمی در دسترس هستند.</span><span class="en">The public release, installation guide and license process are available through the official channels.</span></p>
+          <h2><span class="fa">امروز اونیکسیا را روی دمو امتحان کنید</span><span class="en">Try ONYXIA on a demo account today</span></h2>
+          <p><span class="fa">تست ۱۴ روزه‌ی رایگان را از ربات تلگرام بگیرید.</span><span class="en">Get the 14-day free trial from the Telegram bot.</span></p>
         </div>
-        <a class="button button-primary" href="https://t.me/OnyxiaEA_Bot" target="_blank" rel="noopener">
-          <span class="fa">ورود به ربات لایسنس</span><span class="en">Open license bot</span><span aria-hidden="true">↗</span>
-        </a>
+        <a class="button button-primary" href="https://t.me/OnyxiaEA_Bot" target="_blank" rel="noopener"><span class="fa">شروع تست رایگان</span><span class="en">Start the free trial</span></a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-top">
-      <a class="wordmark" href="#top"><span class="wordmark-mark">O</span><span>ONYXIA<span class="wordmark-ea"> EA</span></span></a>
-      <p><span class="fa">ابزارهای حرفه‌ای برای MetaTrader 5</span><span class="en">Professional tools for MetaTrader 5</span></p>
-      <div class="footer-links">
-        <a href="https://t.me/onyxia_ea" target="_blank" rel="noopener">Telegram</a>
-        <a href="https://t.me/OnyxiaEA_Support" target="_blank" rel="noopener">Support</a>
+      <div class="footer-brand">
+        <a class="wordmark" href="#top"><span class="wordmark-mark" aria-hidden="true"></span><span class="wordmark-text">ONYXIA<span class="wordmark-ea">EA</span></span></a>
+        <p><span class="fa">پنل معاملاتی حرفه‌ای برای MetaTrader 5</span><span class="en">A professional trading panel for MetaTrader 5</span></p>
+      </div>
+      <div class="footer-col">
+        <h3><span class="fa">محصول</span><span class="en">Product</span></h3>
+        <a href="https://github.com/Onyxia-ea/onyxia-licenses/releases/latest" target="_blank" rel="noopener"><span class="fa">دانلود</span><span class="en">Download</span></a>
+        <a href="#manual"><span class="fa">راهنمای کاربر</span><span class="en">User manual</span></a>
+        <a href="https://github.com/Onyxia-ea/onyxia-licenses/blob/main/docs/INSTALLATION.md" target="_blank" rel="noopener"><span class="fa">راهنمای نصب</span><span class="en">Installation guide</span></a>
+      </div>
+      <div class="footer-col">
+        <h3><span class="fa">ارتباط</span><span class="en">Contact</span></h3>
+        <a href="https://t.me/OnyxiaEA_Bot" target="_blank" rel="noopener"><span class="fa">ربات لایسنس</span><span class="en">License bot</span></a>
+        <a href="https://t.me/OnyxiaEA_Support" target="_blank" rel="noopener"><span class="fa">پشتیبانی</span><span class="en">Support</span></a>
+        <a href="https://t.me/onyxia_ea" target="_blank" rel="noopener"><span class="fa">کانال تلگرام</span><span class="en">Telegram channel</span></a>
         <a href="https://www.instagram.com/onyxia_ea" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://github.com/Onyxia-ea/onyxia-licenses" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:onyxiaea@gmail.com">onyxiaea@gmail.com</a>
       </div>
     </div>
     <div class="container footer-bottom">
       <span>© <span id="year">2026</span> ONYXIA EA</span>
-      <span class="risk-note"><span class="fa">معامله‌گری با ریسک همراه است. عملکرد آینده تضمین‌شده نیست.</span><span class="en">Trading involves risk. Future performance is not guaranteed.</span></span>
+      <span class="risk-note"><span class="fa">معامله‌گری با ریسک همراه است و عملکرد گذشته آینده را تضمین نمی‌کند. اونیکسیا سودی را تضمین نمی‌کند.</span><span class="en">Trading involves risk and past performance does not guarantee future results. ONYXIA does not guarantee profits.</span></span>
     </div>
   </footer>
 </body>
