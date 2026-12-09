@@ -4,6 +4,19 @@
   const languageButton = document.querySelector(".language-toggle");
   const menuButton = document.querySelector(".menu-toggle");
   const menu = document.querySelector(".main-nav");
+  let billingCycle = "m";
+
+  /* pricing: monthly / yearly, digits follow the language */
+  function renderPrices() {
+    const locale = body.dataset.lang === "fa" ? "fa-IR" : "en-US";
+    document.querySelectorAll("[data-price]").forEach((el) => {
+      const value = Number(el.dataset[billingCycle]);
+      if (!Number.isNaN(value)) el.textContent = value.toLocaleString(locale);
+    });
+    document.querySelectorAll(".cycle-label").forEach((el) => {
+      if (el.dataset[billingCycle]) el.textContent = el.dataset[billingCycle];
+    });
+  }
 
   /* language: Persian by default, remembered between visits */
   function setLanguage(language) {
@@ -13,6 +26,7 @@
     root.dir = selected === "fa" ? "rtl" : "ltr";
     if (languageButton) languageButton.textContent = selected === "fa" ? "EN" : "FA";
     try { localStorage.setItem("onyxia-language", selected); } catch (_) {}
+    renderPrices();
   }
   let saved = "fa";
   try { saved = localStorage.getItem("onyxia-language") || "fa"; } catch (_) {}
@@ -20,6 +34,16 @@
   if (languageButton) {
     languageButton.addEventListener("click", () => setLanguage(body.dataset.lang === "fa" ? "en" : "fa"));
   }
+
+  /* billing toggle */
+  const cycleButtons = document.querySelectorAll(".billing-toggle [data-cycle]");
+  cycleButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      billingCycle = button.dataset.cycle === "y" ? "y" : "m";
+      cycleButtons.forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
+      renderPrices();
+    });
+  });
 
   /* mobile menu */
   if (menuButton && menu) {
