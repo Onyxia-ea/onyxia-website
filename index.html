@@ -158,6 +158,34 @@ footer{border-top:1px solid var(--edge);padding:52px 0 32px;background:#080A0E}
 .sec{padding:60px 0}
 }
 @media(max-width:420px){.mock-body{grid-template-columns:1fr}.side{border-inline-start:0;border-top:1px solid var(--edge)}}
+.includes {
+  margin-top: 22px;
+  background: var(--surf);
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  padding: 26px 24px;
+}
+
+.includes h3 {
+  font-size: 17px;
+  margin-bottom: 16px;
+}
+
+.includes .feat {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px 24px;
+}
+
+.plan .btn {
+  margin-top: auto;
+}
+
+@media (max-width: 700px) {
+  .includes .feat {
+    grid-template-columns: 1fr;
+  }
+}
 </style>
 </head>
 <body>
